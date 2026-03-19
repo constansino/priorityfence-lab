@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PriorityFence Lab</title>
+    <meta
+      name="description"
+      content="PriorityFence Lab turns a noisy task stack into a protected priority lane, a later queue, a delay-risk note, and a forwardable client update."
+    />
+    <meta property="og:title" content="PriorityFence Lab" />
+    <meta
+      property="og:description"
+      content="Fence in the priorities that matter now and push the rest out of the active lane."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Priority control for freelancers and lean teams</p>
+          <h1>PriorityFence Lab</h1>
+          <p class="hero-text">
+            Turn a crowded work stack into a protected priority lane, a later
+            queue, a delay-risk note, and a message that explains what stays in
+            focus and what moves out of the current lane.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Useful for</p>
+          <ul>
+            <li>launch weeks with too many active asks</li>
+            <li>retainers drowning in priority churn</li>
+            <li>small teams protecting one outcome at a time</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the work stack, the goal, and the rule for what stays active.</p>
+          </div>
+
+          <form id="fenceForm">
+            <label>
+              Project or account
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Launch operations sprint"
+              />
+            </label>
+
+            <label>
+              Current goal
+              <input
+                id="goal"
+                name="goal"
+                type="text"
+                placeholder="Ship the highest-impact launch assets by Friday"
+              />
+            </label>
+
+            <label>
+              Task stack
+              <textarea
+                id="tasks"
+                name="tasks"
+                rows="6"
+                placeholder="Finalize landing page hero&#10;Approve ad copy&#10;Resize social image set&#10;Clean reporting labels&#10;Polish internal SOP notes"
+              ></textarea>
+            </label>
+
+            <label>
+              Priority rule
+              <input
+                id="priorityRule"
+                name="priorityRule"
+                type="text"
+                placeholder="Only work directly tied to launch traffic and conversion stays active"
+              />
+            </label>
+
+            <label>
+              Main constraint
+              <input
+                id="constraint"
+                name="constraint"
+                type="text"
+                placeholder="Only one review window remains before launch"
+              />
+            </label>
+
+            <label>
+              Risk if priority focus breaks
+              <input
+                id="risk"
+                name="risk"
+                type="text"
+                placeholder="Launch slips and the highest-value work loses execution quality"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Priority Fence</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy these blocks into email, Slack, Notion, or a project memo.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Protected Priority Lane</h3>
+                <button data-copy="lane">Copy</button>
+              </div>
+              <pre id="lane"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Later Queue</h3>
+                <button data-copy="later">Copy</button>
+              </div>
+              <pre id="later"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Note</h3>
+                <button data-copy="riskNote">Copy</button>
+              </div>
+              <pre id="riskNote"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Client Update</h3>
+                <button data-copy="message">Copy</button>
+              </div>
+              <pre id="message"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
